@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/b604a7de-b416-4b7e-90b0-90d09a478cab" width="100%" alt="NeoMusic, a cyberpunk music player for Android">
+<img src="https://github.com/user-attachments/assets/bd7a314d-de11-4a28-b665-ccef25d0d693" width="100%" alt="NeoMusic, a cyberpunk music player for Android"/>
 
 # NeoMusic
 
@@ -25,7 +25,6 @@ Pick whichever works best for you. All channels deliver the same app.
 | [![Google Play](https://img.shields.io/badge/Google_Play-Install-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tashila.neomusic) | Recommended if you have Google Play: one-tap install and auto-updates. |
 | [![AppGallery](https://img.shields.io/badge/Huawei_AppGallery-Install-C8102E?style=for-the-badge&logo=huawei&logoColor=white)](https://appgallery.cloud.huawei.com/appDetail?pkgName=com.tashila.neomusic) | For Huawei devices without Google services. |
 | [![Direct APK](https://img.shields.io/badge/Direct_APK-Download-00E5FF?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) | No Play Store needed. Get updates first, works everywhere. |
-| [![Website](https://img.shields.io/badge/Website-neomusic.tashila.me-FF00A0?style=for-the-badge&logo=firefox&logoColor=white)](https://neomusic.tashila.me) | Screenshots, feature tour, and premium. |
 
 ---
 
