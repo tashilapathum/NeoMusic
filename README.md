@@ -6,11 +6,12 @@
 
 **A cyberpunk music player, hand-drawn in code.**
 
-Every other music app looks the same. NeoMusic doesn't. Every pixel is drawn from scratch: no templates, no UI kits, no Material Design. The result is a neon-lit player that glows, reacts, and feels like nothing else on Android.
+Every other music app looks the same. NeoMusic doesn't. Every pixel is drawn from scratch: no templates, no UI kits, no Material Design. The result is a neon-lit player that glows, reacts, and feels like nothing else — on Android **and now on Linux**.
 
 [![Latest release](https://img.shields.io/github/v/release/tashilapathum/NeoMusic?style=for-the-badge&color=00E5FF&label=latest)](../../releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/tashilapathum/NeoMusic/total?style=for-the-badge&color=FF00A0&label=downloads)](../../releases)
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Linux x86-64](https://img.shields.io/badge/Linux-x86--64-00E5FF?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
@@ -26,6 +27,29 @@ Pick whichever works best for you. All channels deliver the same app.
 | [![AppGallery](https://img.shields.io/badge/Huawei_AppGallery-Install-C8102E?style=for-the-badge&logo=huawei&logoColor=white)](https://appgallery.cloud.huawei.com/appDetail?pkgName=com.tashila.neomusic) | For Huawei devices without Google services. |
 | [![Direct APK](https://img.shields.io/badge/Direct_APK-Download-00E5FF?style=for-the-badge&logo=android&logoColor=black)](../../releases/latest) | No Play Store needed. Get updates first, works everywhere. |
 
+### 🐧 Linux desktop
+
+The same player, same hand-drawn UI, running natively on your desktop — it scans your music folder
+in place, plays through GStreamer, and answers your media keys through MPRIS.
+
+**Arch, CachyOS, EndeavourOS, Manjaro, Garuda** — from the AUR:
+
+```bash
+yay -S neomusic-bin      # or: paru -S neomusic-bin
+```
+
+**Any other distro** — download the `.AppImage` from the [latest release](../../releases/latest):
+
+```bash
+chmod +x neomusic-*-x86_64.AppImage
+./neomusic-*-x86_64.AppImage
+```
+
+You need GStreamer installed (`gstreamer` and its `base`, `good`, `ugly`, `bad` plugin packages,
+plus `gst-libav`) — most desktop installs already have it. Without the `ugly`/`libav` plugins MP3
+and AAC will not play, and the app tells you so. x86-64 only for now, on X11 or Wayland
+(through XWayland).
+
 ---
 
 ## ✨ Features
@@ -40,6 +64,7 @@ Pick whichever works best for you. All channels deliver the same app.
 - **Listening stats:** canvas-drawn charts of your habits
 - **15 languages:** fully localized interface
 - **Lightweight:** ~5 MB install, runs smoothly on older devices
+- **Linux desktop:** the full player, plus a tag editor, playlist import/export and MPRIS media-key support
 
 ### 🎨 Premium (one-time purchase)
 
@@ -72,7 +97,8 @@ NeoMusic collects **no data**. No analytics, no crash reporting, no account, no 
 
 Use the [Issues](../../issues) tab. Please search before opening a new one.
 
-- **Bug?** → [Bug report](../../issues/new?template=bug_report.md)
+- **Bug?** → [Bug report](../../issues/new?template=bug_report.yml) — the form asks whether you are on Android or Linux
+- **Purchase or licence key problem?** → email **neomusicapp@gmail.com**
 - **Feature request?** → [Feature request](../../issues/new?template=feature_request.md)
 
 ---
