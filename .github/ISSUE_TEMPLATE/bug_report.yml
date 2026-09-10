@@ -1,0 +1,75 @@
+name: Bug report
+description: Something isn't working correctly
+labels: [bug]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which app?
+      description: NeoMusic runs on Android and on Linux desktop; the two share most of their code but not all of it.
+      options:
+        - Android
+        - Linux desktop
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: NeoMusic version
+      description: Settings → About. e.g. 0.9.1
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      description: "Android: version and device, e.g. Android 14, Pixel 7. Linux: distribution, desktop environment and whether you are on X11 or Wayland, e.g. Fedora 42, KDE Plasma, Wayland."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install-source
+    attributes:
+      label: How did you install it?
+      options:
+        - Google Play
+        - Huawei AppGallery
+        - Direct APK
+        - AUR (neomusic-bin)
+        - AppImage
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: A clear description of the bug, and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: input
+    id: file-format
+    attributes:
+      label: Which file format, if it is a playback problem?
+      description: e.g. MP3, FLAC, AAC, Opus. On Linux, decoding depends on which GStreamer plugins you have installed.
+
+  - type: textarea
+    id: extras
+    attributes:
+      label: Screenshots, recording or log output
+      description: Optional, but they help. On Linux, run `neomusic` from a terminal and paste anything it prints.

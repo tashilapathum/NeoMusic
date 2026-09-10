@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Email support
+    url: mailto:neomusicapp@gmail.com
+    about: Purchases, licence keys and anything you would rather not post publicly
   - name: Google Play reviews
     url: https://play.google.com/store/apps/details?id=com.tashila.neomusic
     about: Leave a review on Google Play
