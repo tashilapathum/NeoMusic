@@ -35,10 +35,11 @@ in place, plays through GStreamer, and answers your media keys through MPRIS.
 **Arch, CachyOS, EndeavourOS, Manjaro, Garuda** — from the AUR:
 
 ```bash
-yay -S neomusic-bin      # or: paru -S neomusic-bin
+yay -S neomusic      # or: paru -S neomusic
 ```
 
-**Any other distro** — download the `.AppImage` from the [latest release](../../releases/latest):
+**Any other distro** — download the `.AppImage` from the
+[Linux 0.3.0 release](../../releases/tag/linux-v0.3.0) (the "latest release" is the Android app):
 
 ```bash
 chmod +x neomusic-*-x86_64.AppImage
