@@ -39,7 +39,7 @@ yay -S neomusic      # or: paru -S neomusic
 ```
 
 **Any other distro** — download the `.AppImage` from the
-[Linux 0.3.0 release](../../releases/tag/linux-v0.3.0) (the "latest release" is the Android app):
+[Linux 0.3.1 release](../../releases/tag/linux-v0.3.1) (the "latest release" is the Android app):
 
 ```bash
 chmod +x neomusic-*-x86_64.AppImage
