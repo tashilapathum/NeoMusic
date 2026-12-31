@@ -6,10 +6,12 @@ body:
     id: platform
     attributes:
       label: Which app?
-      description: NeoMusic runs on Android and on Linux desktop; the two share most of their code but not all of it.
+      description: The Android and desktop apps share most of their code but not all of it.
       options:
         - Android
-        - Linux desktop
+        - Windows
+        - macOS
+        - Linux
     validations:
       required: true
 
@@ -25,7 +27,7 @@ body:
     id: system
     attributes:
       label: Your system
-      description: "Android: version and device, e.g. Android 14, Pixel 7. Linux: distribution, desktop environment and whether you are on X11 or Wayland, e.g. Fedora 42, KDE Plasma, Wayland."
+      description: "Android: version and device, e.g. Android 14, Pixel 7. Windows or macOS: version, e.g. Windows 11, macOS 26 on an M2. Linux: distribution, desktop environment and whether you are on X11 or Wayland, e.g. Fedora 42, KDE Plasma, Wayland."
     validations:
       required: true
 
@@ -37,7 +39,9 @@ body:
         - Google Play
         - Huawei AppGallery
         - Direct APK
-        - AUR (neomusic-bin)
+        - Windows installer (.exe or .msi)
+        - macOS .dmg
+        - AUR (neomusic)
         - AppImage
         - Other
     validations:
